@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-12-02T09:34:01.735Z",
+  "environment": {
+    "browser": "Chromium",
+    "os": "Windows (10.0.26300)",
+    "name": "Development",
+    "baseUrl": "http://localhost:5173"
+  },
+  "summary": {
+    "total": 0,
+    "passed": 0,
+    "failed": 0,
+    "flaky": 0,
+    "confirmedBugs": 0,
+    "unconfirmedFailures": 0,
+    "passRate": 0,
+    "failRate": 0,
+    "criticalOrHighBugs": 0,
+    "durationMs": 26,
+    "durationLabel": "26ms"
+  },
+  "cases": []
+}

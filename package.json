@@ -1,0 +1,34 @@
+{
+  "name": "growdesk-qa-playwright",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "packageManager": "npm@10.9.2",
+  "description": "Standalone GrowDesk QA Playwright E2E Automation & QA Portal Reporting Suite",
+  "scripts": {
+    "testcases": "playwright test",
+    "testcases:live": "node -e \"process.env.E2E_LIVE='1'; import('node:child_process').then(m => m.execFileSync(process.execPath, ['node_modules/@playwright/test/cli.js', 'test', ...process.argv.slice(1)], { stdio: 'inherit' }))\"",
+    "testcases:local": "node -e \"process.env.E2E_LIVE='1'; process.env.E2E_ENV='Local'; process.env.PLAYWRIGHT_BASE_URL=process.env.LOCAL_BASE_URL||'http://localhost:5173'; process.env.BACKEND_API_URL=process.env.LOCAL_API_URL||'http://localhost:5000/api/v1'; import('node:child_process').then(m => m.execFileSync(process.execPath, ['node_modules/@playwright/test/cli.js', 'test', ...process.argv.slice(1)], { stdio: 'inherit' }))\"",
+    "testcases:deployed": "node -e \"process.env.E2E_LIVE='1'; import('node:child_process').then(m => m.execFileSync(process.execPath, ['node_modules/@playwright/test/cli.js', 'test', ...process.argv.slice(1)], { stdio: 'inherit' }))\"",
+    "testcases:new": "node e2e/utils/createModulePlaywright.js",
+    "testcases:module": "node e2e/utils/runModulePlaywright.js",
+    "test:quick": "node e2e/utils/runModulePlaywright.js",
+    "test:full": "playwright test",
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "playwright test --headed --workers=3",
+    "test:e2e:ui": "playwright test --ui",
+    "test:debug": "node -e \"process.env.PW_SPEED=process.env.PW_SPEED||'slow'; import('node:child_process').then(m => m.execFileSync(process.execPath, ['node_modules/@playwright/test/cli.js', 'test', '--headed', '--workers=1', ...process.argv.slice(1)], { stdio: 'inherit' }))\"",
+    "test:report": "playwright show-report .playwright/html-report",
+    "qa:report": "node e2e/utils/openLiveServerReport.js",
+    "qa:portal": "node e2e/utils/openLiveServerReport.js",
+    "qa:import": "node e2e/utils/syncQaWorkbook.mjs"
+  },
+  "engines": {
+    "node": ">=20.19.0",
+    "npm": ">=10.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  }
+}
