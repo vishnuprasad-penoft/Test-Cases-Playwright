@@ -28,7 +28,7 @@ const BASE_URL =
   process.env.PLAYWRIGHT_BASE_URL ||
   process.env.FRONTEND_URL ||
   process.env.VITE_SITE_URL ||
-  'http://localhost:5173'
+  'https://designv2.growdesks.com'
 
 const PW_SPEED_PRESETS = {
   normal: 50,

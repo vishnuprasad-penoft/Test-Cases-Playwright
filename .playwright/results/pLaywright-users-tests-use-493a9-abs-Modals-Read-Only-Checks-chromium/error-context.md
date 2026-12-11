@@ -1,0 +1,524 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: pLaywright\users\tests\user-details\user-details-excel-full-coverage.spec.ts >> User Details Subpage — Full Excel Gap Coverage (USR-ACT, USR-PER, USR-ORG, USR-PRM, USR-SEC, USR-LIF) >> USR-ORG-002 USR-ORG-003 USR-ORG-004 USR-ORG-005 USR-ORG-006 USR-ORG-007 USR-ORG-008 USR-ORG-009 USR-ORG-010 USR-ORG-011 USR-PRM-003 USR-PRM-004 USR-PRM-005 USR-PRM-006 USR-PRM-007 USR-PRM-008 USR-PRM-009 USR-PRM-010 USR-PRM-011 USR-PRM-012 Organisation & Permission Matrix Tabs, Modals & Read-Only Checks
+- Location: pLaywright\users\tests\user-details\user-details-excel-full-coverage.spec.ts:69:3
+
+# Error details
+
+```
+Error: expect(locator).toBeVisible() failed
+
+Locator: getByRole('dialog')
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" getByRole('dialog') with timeout 15000ms
+  - waiting for getByRole('dialog')
+
+```
+
+```yaml
+- complementary:
+  - link "Growdesk":
+    - /url: /admin
+    - img "Growdesk"
+  - navigation:
+    - link "Dashboard":
+      - /url: /admin
+    - link "Design System":
+      - /url: /admin/design-system
+    - button "Startup Academy"
+    - link "Help & FAQs":
+      - /url: /admin/help-faqs
+    - button "Admin Console"
+    - link "Users":
+      - /url: /admin/console/users
+    - link "Domains":
+      - /url: /admin/console/domains
+    - link "Roles":
+      - /url: /admin/console/roles
+    - link "Permission Matrix":
+      - /url: /admin/console/permission-matrix
+    - link "Departments":
+      - /url: /admin/console/departments
+    - link "Locations":
+      - /url: /admin/console/locations
+    - link "Lifecycle":
+      - /url: /admin/console/lifecycle
+    - link "Sessions":
+      - /url: /admin/console/sessions
+    - link "Audit Logs":
+      - /url: /admin/console/audit-logs
+    - link "Access & Security":
+      - /url: /admin/console/access-security
+    - button "Settings"
+  - img "Manu Mathew"
+  - paragraph: Manu Mathew
+  - paragraph: manu@growdesks.com
+  - button "Sign out"
+  - button "Collapse sidebar"
+- banner:
+  - text: Fri, 11 Dec 2026 | 01:52 pm
+  - button "Switch to Dark Mode"
+  - button "AD"
+- main:
+  - heading "User details" [level=2]
+  - text: Identity, organization, security, lifecycle, and activity information.
+  - button "Back":
+    - img
+    - text: Back
+  - button "More actions":
+    - img
+  - button "Change profile image": S
+  - button "Change profile image":
+    - img
+  - heading "Shinto Shaju" [level=3]
+  - img
+  - text: Active active
+  - paragraph: shinto.shaju@penoft.com · USR-17397620
+  - text: +918943623947 Joined 11 Dec 2026, 11:02 am
+  - tablist:
+    - tab "Personal"
+    - tab "Organisation"
+    - tab "Permission Matrix" [selected]
+    - tab "Security & Sessions"
+    - tab "Lifecycle"
+    - tab "Activity"
+  - heading "Role Permissions" [level=4]
+  - paragraph: Module-level access inherited from the assigned role.
+  - paragraph: Assigned Role
+  - img
+  - text: Backend Engineer
+  - paragraph: Permissions Granted
+  - paragraph: 0 of 479
+  - paragraph: Access Type
+  - paragraph: Role Based
+  - paragraph: Access Level
+  - text: Granular
+  - heading "Permission Matrix" [level=4]
+  - paragraph: You are in edit mode. Toggle permissions and click Save changes when finished.
+  - button "Cancel"
+  - button "Save changes" [disabled]:
+    - img
+    - text: Save changes
+  - table:
+    - rowgroup:
+      - row "Sidebar Module / Permission View Create Edit Delete Approve Assign Publish Import Export Manage":
+        - columnheader "Sidebar Module / Permission"
+        - columnheader "View"
+        - columnheader "Create"
+        - columnheader "Edit"
+        - columnheader "Delete"
+        - columnheader "Approve"
+        - columnheader "Assign"
+        - columnheader "Publish"
+        - columnheader "Import"
+        - columnheader "Export"
+        - columnheader "Manage"
+    - rowgroup:
+      - row "Dashboard Dashboard view — — — — — — — — —":
+        - cell "Dashboard":
+          - button "Dashboard":
+            - img
+            - text: Dashboard
+        - cell "Dashboard view":
+          - checkbox "Dashboard view"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+      - row "Dropdown 0/7 Dropdown view Dropdown create Dropdown edit Dropdown delete — — — — — Dropdown manage":
+        - cell "Dropdown 0/7":
+          - button "Dropdown":
+            - img
+            - text: Dropdown
+          - text: 0/7
+        - cell "Dropdown view":
+          - checkbox "Dropdown view"
+        - cell "Dropdown create":
+          - checkbox "Dropdown create"
+        - cell "Dropdown edit":
+          - checkbox "Dropdown edit"
+        - cell "Dropdown delete":
+          - checkbox "Dropdown delete"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "Dropdown manage":
+          - checkbox "Dropdown manage"
+      - row "Design System 0/3 Design System view — Design System edit — — — — — — Design System manage":
+        - cell "Design System 0/3":
+          - button "Design System":
+            - img
+            - text: Design System
+          - text: 0/3
+        - cell "Design System view":
+          - checkbox "Design System view"
+        - cell "—"
+        - cell "Design System edit":
+          - checkbox "Design System edit"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "Design System manage":
+          - checkbox "Design System manage"
+      - row "Admin Console 0/150 Admin Console view Admin Console create Admin Console edit Admin Console delete Admin Console approve Admin Console assign Admin Console publish Admin Console import Admin Console download Admin Console manage":
+        - cell "Admin Console 0/150":
+          - button "Admin Console":
+            - img
+            - text: Admin Console
+          - text: 0/150
+        - cell "Admin Console view":
+          - checkbox "Admin Console view"
+        - cell "Admin Console create":
+          - checkbox "Admin Console create"
+        - cell "Admin Console edit":
+          - checkbox "Admin Console edit"
+        - cell "Admin Console delete":
+          - checkbox "Admin Console delete"
+        - cell "Admin Console approve":
+          - checkbox "Admin Console approve"
+        - cell "Admin Console assign":
+          - checkbox "Admin Console assign"
+        - cell "Admin Console publish":
+          - checkbox "Admin Console publish"
+        - cell "Admin Console import":
+          - checkbox "Admin Console import"
+        - cell "Admin Console download":
+          - checkbox "Admin Console download"
+        - cell "Admin Console manage":
+          - checkbox "Admin Console manage"
+      - row "Startups 0/23 Startups view Startups create Startups edit Startups delete Startups approve Startups assign — — Startups download Startups manage":
+        - cell "Startups 0/23":
+          - button "Startups":
+            - img
+            - text: Startups
+          - text: 0/23
+        - cell "Startups view":
+          - checkbox "Startups view"
+        - cell "Startups create":
+          - checkbox "Startups create"
+        - cell "Startups edit":
+          - checkbox "Startups edit"
+        - cell "Startups delete":
+          - checkbox "Startups delete"
+        - cell "Startups approve":
+          - checkbox "Startups approve"
+        - cell "Startups assign":
+          - checkbox "Startups assign"
+        - cell "—"
+        - cell "—"
+        - cell "Startups download":
+          - checkbox "Startups download"
+        - cell "Startups manage":
+          - checkbox "Startups manage"
+      - row "Mentors 0/23 Mentors view Mentors create Mentors edit Mentors delete Mentors approve Mentors assign — — Mentors download Mentors manage":
+        - cell "Mentors 0/23":
+          - button "Mentors":
+            - img
+            - text: Mentors
+          - text: 0/23
+        - cell "Mentors view":
+          - checkbox "Mentors view"
+        - cell "Mentors create":
+          - checkbox "Mentors create"
+        - cell "Mentors edit":
+          - checkbox "Mentors edit"
+        - cell "Mentors delete":
+          - checkbox "Mentors delete"
+        - cell "Mentors approve":
+          - checkbox "Mentors approve"
+        - cell "Mentors assign":
+          - checkbox "Mentors assign"
+        - cell "—"
+        - cell "—"
+        - cell "Mentors download":
+          - checkbox "Mentors download"
+        - cell "Mentors manage":
+          - checkbox "Mentors manage"
+      - row "Consultants 0/23 Consultants view Consultants create Consultants edit Consultants delete Consultants approve Consultants assign — — Consultants download Consultants manage":
+        - cell "Consultants 0/23":
+          - button "Consultants":
+            - img
+            - text: Consultants
+          - text: 0/23
+        - cell "Consultants view":
+          - checkbox "Consultants view"
+        - cell "Consultants create":
+          - checkbox "Consultants create"
+        - cell "Consultants edit":
+          - checkbox "Consultants edit"
+        - cell "Consultants delete":
+          - checkbox "Consultants delete"
+        - cell "Consultants approve":
+          - checkbox "Consultants approve"
+        - cell "Consultants assign":
+          - checkbox "Consultants assign"
+        - cell "—"
+        - cell "—"
+        - cell "Consultants download":
+          - checkbox "Consultants download"
+        - cell "Consultants manage":
+          - checkbox "Consultants manage"
+      - row "Events 0/23 Events view Events create Events edit Events delete Events approve Events assign Events publish — Events download Events manage":
+        - cell "Events 0/23":
+          - button "Events":
+            - img
+            - text: Events
+          - text: 0/23
+        - cell "Events view":
+          - checkbox "Events view"
+        - cell "Events create":
+          - checkbox "Events create"
+        - cell "Events edit":
+          - checkbox "Events edit"
+        - cell "Events delete":
+          - checkbox "Events delete"
+        - cell "Events approve":
+          - checkbox "Events approve"
+        - cell "Events assign":
+          - checkbox "Events assign"
+        - cell "Events publish":
+          - checkbox "Events publish"
+        - cell "—"
+        - cell "Events download":
+          - checkbox "Events download"
+        - cell "Events manage":
+          - checkbox "Events manage"
+      - row "Settings 0/14 Settings view — Settings edit Settings delete — — — — Settings download Settings manage":
+        - cell "Settings 0/14":
+          - button "Settings":
+            - img
+            - text: Settings
+          - text: 0/14
+        - cell "Settings view":
+          - checkbox "Settings view"
+        - cell "—"
+        - cell "Settings edit":
+          - checkbox "Settings edit"
+        - cell "Settings delete":
+          - checkbox "Settings delete"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "Settings download":
+          - checkbox "Settings download"
+        - cell "Settings manage":
+          - checkbox "Settings manage"
+      - row "Credits 0/23 Credits view Credits create Credits edit Credits delete Credits approve Credits assign Credits publish — Credits download Credits manage":
+        - cell "Credits 0/23":
+          - button "Credits":
+            - img
+            - text: Credits
+          - text: 0/23
+        - cell "Credits view":
+          - checkbox "Credits view"
+        - cell "Credits create":
+          - checkbox "Credits create"
+        - cell "Credits edit":
+          - checkbox "Credits edit"
+        - cell "Credits delete":
+          - checkbox "Credits delete"
+        - cell "Credits approve":
+          - checkbox "Credits approve"
+        - cell "Credits assign":
+          - checkbox "Credits assign"
+        - cell "Credits publish":
+          - checkbox "Credits publish"
+        - cell "—"
+        - cell "Credits download":
+          - checkbox "Credits download"
+        - cell "Credits manage":
+          - checkbox "Credits manage"
+      - row "Course Management 0/78 Course Management view Course Management create Course Management edit Course Management delete Course Management approve — Course Management publish Course Management import Course Management download Course Management manage":
+        - cell "Course Management 0/78":
+          - button "Course Management":
+            - img
+            - text: Course Management
+          - text: 0/78
+        - cell "Course Management view":
+          - checkbox "Course Management view"
+        - cell "Course Management create":
+          - checkbox "Course Management create"
+        - cell "Course Management edit":
+          - checkbox "Course Management edit"
+        - cell "Course Management delete":
+          - checkbox "Course Management delete"
+        - cell "Course Management approve":
+          - checkbox "Course Management approve"
+        - cell "—"
+        - cell "Course Management publish":
+          - checkbox "Course Management publish"
+        - cell "Course Management import":
+          - checkbox "Course Management import"
+        - cell "Course Management download":
+          - checkbox "Course Management download"
+        - cell "Course Management manage":
+          - checkbox "Course Management manage"
+      - row "Businesses 0/23 Businesses view Businesses create Businesses edit Businesses delete Businesses approve Businesses assign Businesses publish — Businesses download Businesses manage":
+        - cell "Businesses 0/23":
+          - button "Businesses":
+            - img
+            - text: Businesses
+          - text: 0/23
+        - cell "Businesses view":
+          - checkbox "Businesses view"
+        - cell "Businesses create":
+          - checkbox "Businesses create"
+        - cell "Businesses edit":
+          - checkbox "Businesses edit"
+        - cell "Businesses delete":
+          - checkbox "Businesses delete"
+        - cell "Businesses approve":
+          - checkbox "Businesses approve"
+        - cell "Businesses assign":
+          - checkbox "Businesses assign"
+        - cell "Businesses publish":
+          - checkbox "Businesses publish"
+        - cell "—"
+        - cell "Businesses download":
+          - checkbox "Businesses download"
+        - cell "Businesses manage":
+          - checkbox "Businesses manage"
+      - row "Help & FAQs 0/6 Help & FAQs view Help & FAQs create Help & FAQs edit Help & FAQs delete — — — — — Help & FAQs manage":
+        - cell "Help & FAQs 0/6":
+          - button "Help & FAQs":
+            - img
+            - text: Help & FAQs
+          - text: 0/6
+        - cell "Help & FAQs view":
+          - checkbox "Help & FAQs view"
+        - cell "Help & FAQs create":
+          - checkbox "Help & FAQs create"
+        - cell "Help & FAQs edit":
+          - checkbox "Help & FAQs edit"
+        - cell "Help & FAQs delete":
+          - checkbox "Help & FAQs delete"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "Help & FAQs manage":
+          - checkbox "Help & FAQs manage"
+      - row "Content & Articles 0/25 Content & Articles view Content & Articles create Content & Articles edit Content & Articles delete Content & Articles approve Content & Articles assign Content & Articles publish Content & Articles import Content & Articles download Content & Articles manage":
+        - cell "Content & Articles 0/25":
+          - button "Content & Articles":
+            - img
+            - text: Content & Articles
+          - text: 0/25
+        - cell "Content & Articles view":
+          - checkbox "Content & Articles view"
+        - cell "Content & Articles create":
+          - checkbox "Content & Articles create"
+        - cell "Content & Articles edit":
+          - checkbox "Content & Articles edit"
+        - cell "Content & Articles delete":
+          - checkbox "Content & Articles delete"
+        - cell "Content & Articles approve":
+          - checkbox "Content & Articles approve"
+        - cell "Content & Articles assign":
+          - checkbox "Content & Articles assign"
+        - cell "Content & Articles publish":
+          - checkbox "Content & Articles publish"
+        - cell "Content & Articles import":
+          - checkbox "Content & Articles import"
+        - cell "Content & Articles download":
+          - checkbox "Content & Articles download"
+        - cell "Content & Articles manage":
+          - checkbox "Content & Articles manage"
+      - row "Media & Storage 0/18 Media & Storage view Media & Storage create Media & Storage edit Media & Storage delete — — Media & Storage publish Media & Storage import Media & Storage download Media & Storage manage":
+        - cell "Media & Storage 0/18":
+          - button "Media & Storage":
+            - img
+            - text: Media & Storage
+          - text: 0/18
+        - cell "Media & Storage view":
+          - checkbox "Media & Storage view"
+        - cell "Media & Storage create":
+          - checkbox "Media & Storage create"
+        - cell "Media & Storage edit":
+          - checkbox "Media & Storage edit"
+        - cell "Media & Storage delete":
+          - checkbox "Media & Storage delete"
+        - cell "—"
+        - cell "—"
+        - cell "Media & Storage publish":
+          - checkbox "Media & Storage publish"
+        - cell "Media & Storage import":
+          - checkbox "Media & Storage import"
+        - cell "Media & Storage download":
+          - checkbox "Media & Storage download"
+        - cell "Media & Storage manage":
+          - checkbox "Media & Storage manage"
+      - row "Communications & Notifications 0/22 Communications & Notifications view Communications & Notifications create Communications & Notifications edit Communications & Notifications delete Communications & Notifications approve — Communications & Notifications publish — Communications & Notifications download Communications & Notifications manage":
+        - cell "Communications & Notifications 0/22":
+          - button "Communications & Notifications":
+            - img
+            - text: Communications & Notifications
+          - text: 0/22
+        - cell "Communications & Notifications view":
+          - checkbox "Communications & Notifications view"
+        - cell "Communications & Notifications create":
+          - checkbox "Communications & Notifications create"
+        - cell "Communications & Notifications edit":
+          - checkbox "Communications & Notifications edit"
+        - cell "Communications & Notifications delete":
+          - checkbox "Communications & Notifications delete"
+        - cell "Communications & Notifications approve":
+          - checkbox "Communications & Notifications approve"
+        - cell "—"
+        - cell "Communications & Notifications publish":
+          - checkbox "Communications & Notifications publish"
+        - cell "—"
+        - cell "Communications & Notifications download":
+          - checkbox "Communications & Notifications download"
+        - cell "Communications & Notifications manage":
+          - checkbox "Communications & Notifications manage"
+      - row "Reports & Analytics 0/17 Reports & Analytics view Reports & Analytics create — — Reports & Analytics approve Reports & Analytics assign Reports & Analytics publish — Reports & Analytics download Reports & Analytics manage":
+        - cell "Reports & Analytics 0/17":
+          - button "Reports & Analytics":
+            - img
+            - text: Reports & Analytics
+          - text: 0/17
+        - cell "Reports & Analytics view":
+          - checkbox "Reports & Analytics view"
+        - cell "Reports & Analytics create":
+          - checkbox "Reports & Analytics create"
+        - cell "—"
+        - cell "—"
+        - cell "Reports & Analytics approve":
+          - checkbox "Reports & Analytics approve"
+        - cell "Reports & Analytics assign":
+          - checkbox "Reports & Analytics assign"
+        - cell "Reports & Analytics publish":
+          - checkbox "Reports & Analytics publish"
+        - cell "—"
+        - cell "Reports & Analytics download":
+          - checkbox "Reports & Analytics download"
+        - cell "Reports & Analytics manage":
+          - checkbox "Reports & Analytics manage"
+  - button "Cancel"
+  - button "Save changes" [disabled]:
+    - img
+    - text: Save changes
+```

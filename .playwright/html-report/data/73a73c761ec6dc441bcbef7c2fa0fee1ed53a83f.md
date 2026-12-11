@@ -1,0 +1,525 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: pLaywright\users\tests\user-details\user-details-org-permissions.spec.ts >> User Details - Organisation & Permission Matrix Tabs (Real Backend) >> USR-PRM-005 & USR-PRM-006 Customize Permission Matrix Modal — Open, Edit Mode & Cancel
+- Location: pLaywright\users\tests\user-details\user-details-org-permissions.spec.ts:66:3
+
+# Error details
+
+```
+Error: expect(locator).toBeVisible() failed
+
+Locator: getByRole('dialog')
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" getByRole('dialog') with timeout 15000ms
+  - waiting for getByRole('dialog')
+
+```
+
+```yaml
+- complementary:
+  - link "Growdesk":
+    - /url: /admin
+    - img "Growdesk"
+  - navigation:
+    - link "Dashboard":
+      - /url: /admin
+    - link "Design System":
+      - /url: /admin/design-system
+    - button "Startup Academy"
+    - link "Help & FAQs":
+      - /url: /admin/help-faqs
+    - button "Admin Console"
+    - link "Users":
+      - /url: /admin/console/users
+    - link "Domains":
+      - /url: /admin/console/domains
+    - link "Roles":
+      - /url: /admin/console/roles
+    - link "Permission Matrix":
+      - /url: /admin/console/permission-matrix
+    - link "Departments":
+      - /url: /admin/console/departments
+    - link "Locations":
+      - /url: /admin/console/locations
+    - link "Lifecycle":
+      - /url: /admin/console/lifecycle
+    - link "Sessions":
+      - /url: /admin/console/sessions
+    - link "Audit Logs":
+      - /url: /admin/console/audit-logs
+    - link "Access & Security":
+      - /url: /admin/console/access-security
+    - button "Settings"
+  - img "Manu Mathew"
+  - paragraph: Manu Mathew
+  - paragraph: manu@growdesks.com
+  - button "Sign out"
+  - button "Collapse sidebar"
+- banner:
+  - text: Fri, 11 Dec 2026 | 01:53 pm
+  - button "Switch to Dark Mode"
+  - button "AD"
+- main:
+  - heading "User details" [level=2]
+  - text: Identity, organization, security, lifecycle, and activity information.
+  - button "Back":
+    - img
+    - text: Back
+  - button "More actions":
+    - img
+  - button "Change profile image":
+    - img "Manu Mathew"
+  - button "Change profile image":
+    - img
+  - heading "Manu Mathew" [level=3]
+  - img
+  - text: Active active
+  - paragraph: manu@growdesks.com · USR-1001
+  - text: +919898989898 Joined 12 Jan 2024, 08:15 pm
+  - tablist:
+    - tab "Personal"
+    - tab "Organisation"
+    - tab "Permission Matrix" [selected]
+    - tab "Security & Sessions"
+    - tab "Lifecycle"
+    - tab "Activity"
+  - heading "Role Permissions" [level=4]
+  - paragraph: Module-level access inherited from the assigned role.
+  - paragraph: Assigned Role
+  - img
+  - text: Super Administrator
+  - paragraph: Permissions Granted
+  - paragraph: 479 of 479
+  - paragraph: Access Type
+  - paragraph: Role Based
+  - paragraph: Access Level
+  - text: Full Access
+  - heading "Permission Matrix" [level=4]
+  - paragraph: You are in edit mode. Toggle permissions and click Save changes when finished.
+  - button "Cancel"
+  - button "Save changes" [disabled]:
+    - img
+    - text: Save changes
+  - table:
+    - rowgroup:
+      - row "Sidebar Module / Permission View Create Edit Delete Approve Assign Publish Import Export Manage":
+        - columnheader "Sidebar Module / Permission"
+        - columnheader "View"
+        - columnheader "Create"
+        - columnheader "Edit"
+        - columnheader "Delete"
+        - columnheader "Approve"
+        - columnheader "Assign"
+        - columnheader "Publish"
+        - columnheader "Import"
+        - columnheader "Export"
+        - columnheader "Manage"
+    - rowgroup:
+      - row "Dashboard Dashboard view — — — — — — — — —":
+        - cell "Dashboard":
+          - button "Dashboard":
+            - img
+            - text: Dashboard
+        - cell "Dashboard view":
+          - checkbox "Dashboard view" [checked]
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+      - row "Dropdown 7/7 Dropdown view Dropdown create Dropdown edit Dropdown delete — — — — — Dropdown manage":
+        - cell "Dropdown 7/7":
+          - button "Dropdown":
+            - img
+            - text: Dropdown
+          - text: 7/7
+        - cell "Dropdown view":
+          - checkbox "Dropdown view" [checked]
+        - cell "Dropdown create":
+          - checkbox "Dropdown create" [checked]
+        - cell "Dropdown edit":
+          - checkbox "Dropdown edit" [checked]
+        - cell "Dropdown delete":
+          - checkbox "Dropdown delete" [checked]
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "Dropdown manage":
+          - checkbox "Dropdown manage" [checked]
+      - row "Design System 3/3 Design System view — Design System edit — — — — — — Design System manage":
+        - cell "Design System 3/3":
+          - button "Design System":
+            - img
+            - text: Design System
+          - text: 3/3
+        - cell "Design System view":
+          - checkbox "Design System view" [checked]
+        - cell "—"
+        - cell "Design System edit":
+          - checkbox "Design System edit" [checked]
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "Design System manage":
+          - checkbox "Design System manage" [checked]
+      - row "Admin Console 150/150 Admin Console view Admin Console create Admin Console edit Admin Console delete Admin Console approve Admin Console assign Admin Console publish Admin Console import Admin Console download Admin Console manage":
+        - cell "Admin Console 150/150":
+          - button "Admin Console":
+            - img
+            - text: Admin Console
+          - text: 150/150
+        - cell "Admin Console view":
+          - checkbox "Admin Console view" [checked]
+        - cell "Admin Console create":
+          - checkbox "Admin Console create" [checked]
+        - cell "Admin Console edit":
+          - checkbox "Admin Console edit" [checked]
+        - cell "Admin Console delete":
+          - checkbox "Admin Console delete" [checked]
+        - cell "Admin Console approve":
+          - checkbox "Admin Console approve" [checked]
+        - cell "Admin Console assign":
+          - checkbox "Admin Console assign" [checked]
+        - cell "Admin Console publish":
+          - checkbox "Admin Console publish" [checked]
+        - cell "Admin Console import":
+          - checkbox "Admin Console import" [checked]
+        - cell "Admin Console download":
+          - checkbox "Admin Console download" [checked]
+        - cell "Admin Console manage":
+          - checkbox "Admin Console manage" [checked]
+      - row "Startups 23/23 Startups view Startups create Startups edit Startups delete Startups approve Startups assign — — Startups download Startups manage":
+        - cell "Startups 23/23":
+          - button "Startups":
+            - img
+            - text: Startups
+          - text: 23/23
+        - cell "Startups view":
+          - checkbox "Startups view" [checked]
+        - cell "Startups create":
+          - checkbox "Startups create" [checked]
+        - cell "Startups edit":
+          - checkbox "Startups edit" [checked]
+        - cell "Startups delete":
+          - checkbox "Startups delete" [checked]
+        - cell "Startups approve":
+          - checkbox "Startups approve" [checked]
+        - cell "Startups assign":
+          - checkbox "Startups assign" [checked]
+        - cell "—"
+        - cell "—"
+        - cell "Startups download":
+          - checkbox "Startups download" [checked]
+        - cell "Startups manage":
+          - checkbox "Startups manage" [checked]
+      - row "Mentors 23/23 Mentors view Mentors create Mentors edit Mentors delete Mentors approve Mentors assign — — Mentors download Mentors manage":
+        - cell "Mentors 23/23":
+          - button "Mentors":
+            - img
+            - text: Mentors
+          - text: 23/23
+        - cell "Mentors view":
+          - checkbox "Mentors view" [checked]
+        - cell "Mentors create":
+          - checkbox "Mentors create" [checked]
+        - cell "Mentors edit":
+          - checkbox "Mentors edit" [checked]
+        - cell "Mentors delete":
+          - checkbox "Mentors delete" [checked]
+        - cell "Mentors approve":
+          - checkbox "Mentors approve" [checked]
+        - cell "Mentors assign":
+          - checkbox "Mentors assign" [checked]
+        - cell "—"
+        - cell "—"
+        - cell "Mentors download":
+          - checkbox "Mentors download" [checked]
+        - cell "Mentors manage":
+          - checkbox "Mentors manage" [checked]
+      - row "Consultants 23/23 Consultants view Consultants create Consultants edit Consultants delete Consultants approve Consultants assign — — Consultants download Consultants manage":
+        - cell "Consultants 23/23":
+          - button "Consultants":
+            - img
+            - text: Consultants
+          - text: 23/23
+        - cell "Consultants view":
+          - checkbox "Consultants view" [checked]
+        - cell "Consultants create":
+          - checkbox "Consultants create" [checked]
+        - cell "Consultants edit":
+          - checkbox "Consultants edit" [checked]
+        - cell "Consultants delete":
+          - checkbox "Consultants delete" [checked]
+        - cell "Consultants approve":
+          - checkbox "Consultants approve" [checked]
+        - cell "Consultants assign":
+          - checkbox "Consultants assign" [checked]
+        - cell "—"
+        - cell "—"
+        - cell "Consultants download":
+          - checkbox "Consultants download" [checked]
+        - cell "Consultants manage":
+          - checkbox "Consultants manage" [checked]
+      - row "Events 23/23 Events view Events create Events edit Events delete Events approve Events assign Events publish — Events download Events manage":
+        - cell "Events 23/23":
+          - button "Events":
+            - img
+            - text: Events
+          - text: 23/23
+        - cell "Events view":
+          - checkbox "Events view" [checked]
+        - cell "Events create":
+          - checkbox "Events create" [checked]
+        - cell "Events edit":
+          - checkbox "Events edit" [checked]
+        - cell "Events delete":
+          - checkbox "Events delete" [checked]
+        - cell "Events approve":
+          - checkbox "Events approve" [checked]
+        - cell "Events assign":
+          - checkbox "Events assign" [checked]
+        - cell "Events publish":
+          - checkbox "Events publish" [checked]
+        - cell "—"
+        - cell "Events download":
+          - checkbox "Events download" [checked]
+        - cell "Events manage":
+          - checkbox "Events manage" [checked]
+      - row "Settings 14/14 Settings view — Settings edit Settings delete — — — — Settings download Settings manage":
+        - cell "Settings 14/14":
+          - button "Settings":
+            - img
+            - text: Settings
+          - text: 14/14
+        - cell "Settings view":
+          - checkbox "Settings view" [checked]
+        - cell "—"
+        - cell "Settings edit":
+          - checkbox "Settings edit" [checked]
+        - cell "Settings delete":
+          - checkbox "Settings delete" [checked]
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "Settings download":
+          - checkbox "Settings download" [checked]
+        - cell "Settings manage":
+          - checkbox "Settings manage" [checked]
+      - row "Credits 23/23 Credits view Credits create Credits edit Credits delete Credits approve Credits assign Credits publish — Credits download Credits manage":
+        - cell "Credits 23/23":
+          - button "Credits":
+            - img
+            - text: Credits
+          - text: 23/23
+        - cell "Credits view":
+          - checkbox "Credits view" [checked]
+        - cell "Credits create":
+          - checkbox "Credits create" [checked]
+        - cell "Credits edit":
+          - checkbox "Credits edit" [checked]
+        - cell "Credits delete":
+          - checkbox "Credits delete" [checked]
+        - cell "Credits approve":
+          - checkbox "Credits approve" [checked]
+        - cell "Credits assign":
+          - checkbox "Credits assign" [checked]
+        - cell "Credits publish":
+          - checkbox "Credits publish" [checked]
+        - cell "—"
+        - cell "Credits download":
+          - checkbox "Credits download" [checked]
+        - cell "Credits manage":
+          - checkbox "Credits manage" [checked]
+      - row "Course Management 78/78 Course Management view Course Management create Course Management edit Course Management delete Course Management approve — Course Management publish Course Management import Course Management download Course Management manage":
+        - cell "Course Management 78/78":
+          - button "Course Management":
+            - img
+            - text: Course Management
+          - text: 78/78
+        - cell "Course Management view":
+          - checkbox "Course Management view" [checked]
+        - cell "Course Management create":
+          - checkbox "Course Management create" [checked]
+        - cell "Course Management edit":
+          - checkbox "Course Management edit" [checked]
+        - cell "Course Management delete":
+          - checkbox "Course Management delete" [checked]
+        - cell "Course Management approve":
+          - checkbox "Course Management approve" [checked]
+        - cell "—"
+        - cell "Course Management publish":
+          - checkbox "Course Management publish" [checked]
+        - cell "Course Management import":
+          - checkbox "Course Management import" [checked]
+        - cell "Course Management download":
+          - checkbox "Course Management download" [checked]
+        - cell "Course Management manage":
+          - checkbox "Course Management manage" [checked]
+      - row "Businesses 23/23 Businesses view Businesses create Businesses edit Businesses delete Businesses approve Businesses assign Businesses publish — Businesses download Businesses manage":
+        - cell "Businesses 23/23":
+          - button "Businesses":
+            - img
+            - text: Businesses
+          - text: 23/23
+        - cell "Businesses view":
+          - checkbox "Businesses view" [checked]
+        - cell "Businesses create":
+          - checkbox "Businesses create" [checked]
+        - cell "Businesses edit":
+          - checkbox "Businesses edit" [checked]
+        - cell "Businesses delete":
+          - checkbox "Businesses delete" [checked]
+        - cell "Businesses approve":
+          - checkbox "Businesses approve" [checked]
+        - cell "Businesses assign":
+          - checkbox "Businesses assign" [checked]
+        - cell "Businesses publish":
+          - checkbox "Businesses publish" [checked]
+        - cell "—"
+        - cell "Businesses download":
+          - checkbox "Businesses download" [checked]
+        - cell "Businesses manage":
+          - checkbox "Businesses manage" [checked]
+      - row "Help & FAQs 6/6 Help & FAQs view Help & FAQs create Help & FAQs edit Help & FAQs delete — — — — — Help & FAQs manage":
+        - cell "Help & FAQs 6/6":
+          - button "Help & FAQs":
+            - img
+            - text: Help & FAQs
+          - text: 6/6
+        - cell "Help & FAQs view":
+          - checkbox "Help & FAQs view" [checked]
+        - cell "Help & FAQs create":
+          - checkbox "Help & FAQs create" [checked]
+        - cell "Help & FAQs edit":
+          - checkbox "Help & FAQs edit" [checked]
+        - cell "Help & FAQs delete":
+          - checkbox "Help & FAQs delete" [checked]
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "Help & FAQs manage":
+          - checkbox "Help & FAQs manage" [checked]
+      - row "Content & Articles 25/25 Content & Articles view Content & Articles create Content & Articles edit Content & Articles delete Content & Articles approve Content & Articles assign Content & Articles publish Content & Articles import Content & Articles download Content & Articles manage":
+        - cell "Content & Articles 25/25":
+          - button "Content & Articles":
+            - img
+            - text: Content & Articles
+          - text: 25/25
+        - cell "Content & Articles view":
+          - checkbox "Content & Articles view" [checked]
+        - cell "Content & Articles create":
+          - checkbox "Content & Articles create" [checked]
+        - cell "Content & Articles edit":
+          - checkbox "Content & Articles edit" [checked]
+        - cell "Content & Articles delete":
+          - checkbox "Content & Articles delete" [checked]
+        - cell "Content & Articles approve":
+          - checkbox "Content & Articles approve" [checked]
+        - cell "Content & Articles assign":
+          - checkbox "Content & Articles assign" [checked]
+        - cell "Content & Articles publish":
+          - checkbox "Content & Articles publish" [checked]
+        - cell "Content & Articles import":
+          - checkbox "Content & Articles import" [checked]
+        - cell "Content & Articles download":
+          - checkbox "Content & Articles download" [checked]
+        - cell "Content & Articles manage":
+          - checkbox "Content & Articles manage" [checked]
+      - row "Media & Storage 18/18 Media & Storage view Media & Storage create Media & Storage edit Media & Storage delete — — Media & Storage publish Media & Storage import Media & Storage download Media & Storage manage":
+        - cell "Media & Storage 18/18":
+          - button "Media & Storage":
+            - img
+            - text: Media & Storage
+          - text: 18/18
+        - cell "Media & Storage view":
+          - checkbox "Media & Storage view" [checked]
+        - cell "Media & Storage create":
+          - checkbox "Media & Storage create" [checked]
+        - cell "Media & Storage edit":
+          - checkbox "Media & Storage edit" [checked]
+        - cell "Media & Storage delete":
+          - checkbox "Media & Storage delete" [checked]
+        - cell "—"
+        - cell "—"
+        - cell "Media & Storage publish":
+          - checkbox "Media & Storage publish" [checked]
+        - cell "Media & Storage import":
+          - checkbox "Media & Storage import" [checked]
+        - cell "Media & Storage download":
+          - checkbox "Media & Storage download" [checked]
+        - cell "Media & Storage manage":
+          - checkbox "Media & Storage manage" [checked]
+      - row "Communications & Notifications 22/22 Communications & Notifications view Communications & Notifications create Communications & Notifications edit Communications & Notifications delete Communications & Notifications approve — Communications & Notifications publish — Communications & Notifications download Communications & Notifications manage":
+        - cell "Communications & Notifications 22/22":
+          - button "Communications & Notifications":
+            - img
+            - text: Communications & Notifications
+          - text: 22/22
+        - cell "Communications & Notifications view":
+          - checkbox "Communications & Notifications view" [checked]
+        - cell "Communications & Notifications create":
+          - checkbox "Communications & Notifications create" [checked]
+        - cell "Communications & Notifications edit":
+          - checkbox "Communications & Notifications edit" [checked]
+        - cell "Communications & Notifications delete":
+          - checkbox "Communications & Notifications delete" [checked]
+        - cell "Communications & Notifications approve":
+          - checkbox "Communications & Notifications approve" [checked]
+        - cell "—"
+        - cell "Communications & Notifications publish":
+          - checkbox "Communications & Notifications publish" [checked]
+        - cell "—"
+        - cell "Communications & Notifications download":
+          - checkbox "Communications & Notifications download" [checked]
+        - cell "Communications & Notifications manage":
+          - checkbox "Communications & Notifications manage" [checked]
+      - row "Reports & Analytics 17/17 Reports & Analytics view Reports & Analytics create — — Reports & Analytics approve Reports & Analytics assign Reports & Analytics publish — Reports & Analytics download Reports & Analytics manage":
+        - cell "Reports & Analytics 17/17":
+          - button "Reports & Analytics":
+            - img
+            - text: Reports & Analytics
+          - text: 17/17
+        - cell "Reports & Analytics view":
+          - checkbox "Reports & Analytics view" [checked]
+        - cell "Reports & Analytics create":
+          - checkbox "Reports & Analytics create" [checked]
+        - cell "—"
+        - cell "—"
+        - cell "Reports & Analytics approve":
+          - checkbox "Reports & Analytics approve" [checked]
+        - cell "Reports & Analytics assign":
+          - checkbox "Reports & Analytics assign" [checked]
+        - cell "Reports & Analytics publish":
+          - checkbox "Reports & Analytics publish" [checked]
+        - cell "—"
+        - cell "Reports & Analytics download":
+          - checkbox "Reports & Analytics download" [checked]
+        - cell "Reports & Analytics manage":
+          - checkbox "Reports & Analytics manage" [checked]
+  - button "Cancel"
+  - button "Save changes" [disabled]:
+    - img
+    - text: Save changes
+```

@@ -36,7 +36,7 @@ const SITE_BASE_URL =
   rootEnv.FRONTEND_URL ||
   process.env.VITE_SITE_URL ||
   rootEnv.VITE_SITE_URL ||
-  'http://localhost:5173';
+  'https://designv2.growdesks.com';
 const DERIVED_API_URL = (() => {
   try {
     const parsed = new URL(SITE_BASE_URL);

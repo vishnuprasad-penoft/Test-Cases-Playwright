@@ -1,3 +1,5 @@
+## Before using this repository Please install live server extension from the extention for auto open html report Extention Link: https://open-vsx.org/vscode/item?itemName=ritwickdey.LiveServer 
+
 # GrowDesk QA Playwright Automation Suite
 
 A standalone, zero-duplication Playwright E2E test execution and QA Reporting workspace built specifically for the **QA Engineering team** to test both **Deployed (Staging / UAT / Production)** and **Local** GrowDesk environments—with rich human-readable failure diagnostics, automatic screenshot/video/trace capture, interactive HTML QA Portal reporting, and VS Code / standalone Live Server auto-opening.
